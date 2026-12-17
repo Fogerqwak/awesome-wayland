@@ -319,6 +319,7 @@ SCREENCASTS
 SCREENSHOTS
 -----------
 
+- ![Python](https://img.shields.io/badge/python-4584b6?style=plastic&logo=python&logoColor=ffde57) [copyshot](https://github.com/Fogerqwak/copyshot) - A region OCR tool for GNOME on Wayland that copies the text or QR code content of a selected screen area to the clipboard, using the screenshot portal and Tesseract
 - ![C++](https://img.shields.io/badge/c++-%235e97d0.svg?style=plastic&logo=c%2B%2B&logoColor=fff) [cullpp](https://codeberg.org/jelte/cullpp) - A minimal wlroots-based region selector implementing the `wlr-layer-shell-unstable-v1` protocol
 - ![C](https://img.shields.io/badge/c-%23044f88.svg?style=plastic&logo=c&logoColor=fff) [dulcepan](https://codeberg.org/vyivel/dulcepan) - A screenshot tool for wlroots-based Wayland compositors, implementing the `wlr-layer-shell-unstable-v1` and `wlr-screencopy-unstable-v1` protocols
 - ![C](https://img.shields.io/badge/c-%23044f88.svg?style=plastic&logo=c&logoColor=fff) [grabit](https://github.com/Creationsss/grabit) - A screenshot, screen-recording, and OCR tool for wlroots-based Wayland compositors implementing the `wlr-data-control-unstable-v1`, `wlr-layer-shell-unstable-v1`, and `wlr-screencopy-unstable-v1` protocols
